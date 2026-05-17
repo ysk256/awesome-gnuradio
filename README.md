@@ -60,6 +60,17 @@ Software / Hardware for GNU Radio.
 - Satellite
   - [gr-satellites](https://github.com/daniestevez/gr-satellites) - GNU Radio decoders for several Amateur satellites 
   - [gr-iridium](https://github.com/muccc/gr-iridium) - Iridium burst detector and demodulator.
+  - [gr-satnogs](https://gitlab.com/librespacefoundation/satnogs/gr-satnogs) - Libre Space Foundation OOT module powering the SatNOGS global ground station network, with demodulators/decoders for many amateur satellites
+  - [satnogs-flowgraphs](https://gitlab.com/librespacefoundation/satnogs/satnogs-flowgraphs) - GNU Radio flowgraphs actually run by SatNOGS ground stations
+  - [gr-leo](https://gitlab.com/librespacefoundation/gr-leo) - LEO satellite link channel simulator (Doppler, free-space path loss, atmospheric losses, etc.)
+  - [gr-gpredict-doppler](https://github.com/ghostop14/gr-gpredict-doppler) - Automatic Doppler correction of the receive frequency via Gpredict
+  - [gr-dslwp](https://github.com/bg2bhc/gr-dslwp) - Decoder for the DSLWP/Longjiang lunar-orbit amateur satellites
+  - [gr-oresat](https://github.com/oresat/oresat-gnuradio) - Telemetry decoder for the OreSat (Portland State Aerospace Society) satellites
+  - [gr-funcube](https://github.com/dl1ksv/gr-funcube) - FUNcube Dongle driver and FUNcube satellite telemetry reception
+  - [gr-starcoder](https://github.com/infostellarinc/gr-starcoder) - Infostellar blocks for satellite communications (LDPC, etc.)
+  - [gr-ccsds](https://github.com/ainfosec/gr-ccsds_ldpc_ar4ja) - CCSDS LDPC AR4JA blocks (deep-space communications standard)
+  - [gr-aausat](https://github.com/aausatx/gr-aausat) - AAUSAT-3/4 CubeSat reception
+  - [gr-inmarsat](https://github.com/argilo/gr-inmarsat) - Inmarsat-C STD-C reception
 
 - Radar
   - [gr-radar](https://github.com/kit-cel/gr-radar) - GNU Radio Radar Toolbox
@@ -103,9 +114,24 @@ Software / Hardware for GNU Radio.
 - LPWA
   - [python-xbee](https://github.com/niolabs/python-xbee) - Python tools for working with XBee radios
 
+- Satellite
+  - [SatDump](https://github.com/SatDump/SatDump) - Universal satellite data processor supporting NOAA, Meteor, GOES, FengYun, Metop, Electro and many more
+  - [meteor_demod](https://github.com/dbdexter-dev/meteor_demod) - QPSK demodulator for Meteor M2/M2-2 weather satellites
+  - [medet](https://github.com/artlav/meteor_decoder) - Meteor M LRPT image decoder
+  - [glrpt](https://github.com/5p4k/glrpt) - GUI application for LRPT reception (Meteor M series)
+  - [noaa-apt](https://github.com/martinber/noaa-apt) - NOAA APT (analog weather satellite) image decoder
+  - [wxtoimg-restored](https://wxtoimgrestored.xyz/) - Classic NOAA APT decoder
+  - [JAERO](https://github.com/jontio/JAERO) - Inmarsat Aero (aircraft communications) ACARS decoder
+  - [iridium-toolkit](https://github.com/muccc/iridium-toolkit) - Iridium frame parser and analysis tools (used together with gr-iridium)
+  - [gpredict](https://github.com/csete/gpredict) - Real-time satellite tracking and orbit prediction (TLE based)
+  - [strf](https://github.com/cbassa/strf) - Satellite tracking toolkit for radio observations (orbit determination from Doppler)
+  - [Hamlib](https://github.com/Hamlib/Hamlib) - Rig and rotator control library, essential for automatic antenna tracking
+
 - GNSS
   - [gps-sdr-sim](https://github.com/osqzss/gps-sdr-sim) - Software-Defined GPS Signal Simulator
   - [GNSS-SDRLIB](https://github.com/taroz/GNSS-SDRLIB) - An Open Source GNSS Software Defined Radio Library
+  - [gnss-sdr](https://github.com/gnss-sdr/gnss-sdr) - GNU Radio based open source GNSS receiver (GPS/Galileo/GLONASS/BeiDou)
+  - [gps-sdr-sim-realtime](https://github.com/iqtlabs/gps-sdr-sim-realtime) - Real-time variant of gps-sdr-sim
 
 - Cell
   - [Kalibrate-RTL](https://github.com/steve-m/kalibrate-rtl) - Kalibrate, or kal, can scan for GSM base stations in a given frequency band and can use those GSM base stations to calculate the local oscillator frequenc offset.
