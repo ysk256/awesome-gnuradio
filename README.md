@@ -26,6 +26,7 @@ Software / Hardware for GNU Radio.
   - [gr-osmosdr](https://osmocom.org/projects/gr-osmosdr/wiki) - By using the OsmoSDR block you can take advantage of a common software api in your application(s) independent of the underlying radio hardware.
   - [gr-foo](https://github.com/bastibl/gr-foo) - Some GNU Radio blocks that I use.
   - [gr-fosphor](https://github.com/osmocom/gr-fosphor) - GNURadio block for spectrum visualization using GPU 
+  - [vamp-mimo-gpu](https://github.com/SaloQT/vamp-mimo-gpu) - Cross-vendor GPU 5G NR PHY (Soft-Output MIMO VAMP/EP/MMSE + 3GPP BG1/BG2 QC-LDPC) GNU Radio gr.sync_block in Rust + WGSL (Vulkan/Metal/DX12, zero CUDA)
   - [gr-paint](https://github.com/drmpeg/gr-paint) - An OFDM Spectrum Painter for GNU Radio
   - [gr-cc11xx](https://github.com/andrepuschmann/gr-cc11xx) - GNU Radio OOT module for communicating with TI CC11xx based devices
   - [gr-recipes](https://github.com/gnuradio/gr-recipes) - Main GNU Radio recipe repository for use with PyBOMBS 
