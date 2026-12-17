@@ -104,6 +104,7 @@ Software / Hardware for GNU Radio.
   - [afsk](https://github.com/casebeer/afsk) - Bell 202 Audio Frequency Shift Keying encoder and APRS packet audio tools
   - [multimon-ng](https://github.com/EliasOenal/multimon-ng) - multimon-ng is the successor of multimon. It decodes the following digital transmission modes
   - [rtl_433](https://github.com/merbanan/rtl_433) - Program to decode traffic from Devices that are broadcasting on 433.9 MHz like temperature sensors
+  - [Etherglass](https://github.com/nazeeh111/ETHERGLASS) - Local CPU/PyTorch tool for inspecting complex I/Q radio recordings, testing classical and learned signal separation, and exporting SigMF
 
 - Library
   - [pyrtlsdr](https://github.com/roger-/pyrtlsdr) - A Python wrapper for librtlsdr (a driver for Realtek RTL2832U based SDR's)
